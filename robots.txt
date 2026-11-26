@@ -1,0 +1,5 @@
+# 모든 검색·AI 크롤러(GPTBot, Google-Extended, PerplexityBot 등)를 막지 않는다.
+User-agent: *
+Allow: /
+
+Sitemap: https://jaegyunkim.github.io/frontend-go-fishing/sitemap.xml
